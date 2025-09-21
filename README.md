@@ -1,17 +1,15 @@
-# Banking System
+# Banking System by Mahmoud Hussien
 
-A simple Banking System project in C++.
+A comprehensive Banking System project developed in C++.
 
 ## Features
 - Create and manage bank accounts
-- Deposit and withdraw money
-- View transaction history
+- Deposit money
+- Withdraw money
+- Transfer money between accounts
+- View all account details and transaction history
 
 ## How to Run
 1. Compile the program:
+   ```bash
    g++ Banking.cpp -o Banking
-2. Run the program:
-   ./Banking
-
-## Author
-Mahmoud Hussien
